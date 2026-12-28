@@ -10,10 +10,10 @@ title: 申請服務
 帳號申請流程如下：
 
 1.  請至[MetaCore系統](https://web.cmdm.tw/metacore/ "MetaCore系統")，使用實驗室指導教授 / PI的資訊註冊新帳號，此帳號將用來申請服務與接收下載分析報告。
-2.  再用學校或服務單位提供給指導教授 / PI的e-mail （例如：principal_investigator@ntu.edu.tw），寫信到ntumetacore@gmail.com註明指導教授/PI姓名、所申請的帳號以及服務單位作為身分驗證，以便人工審核並提升帳號權限，目的為確認指導教授/PI確實瞭解分析服務申請。
+2.  再用學校或服務單位提供給指導教授 / PI的e-mail （例如：principal_investigator@ntu.edu.tw），寫信到ntumcmetacore@gmail.com註明指導教授/PI姓名、所申請的帳號以及服務單位作為身分驗證，以便人工審核並提升帳號權限，目的為確認指導教授/PI確實瞭解分析服務申請。
 3.  一旦審核並提昇權限後，會再以e-mail通知，屆時再登入系統，申請代謝體研究服務。申請服務流程請參照以下[常見問題1.3](#13-如何申請代謝體核心實驗室的各項服務)
 
-如有任何問題，請寫信至ntumetacore@gmail.com，我們會儘快協助您。目前申請服務後約需2個月方可收到分析報告，謝謝您。
+如有任何問題，請寫信至ntumcmetacore@gmail.com，我們會儘快協助您。目前申請服務後約需2個月方可收到分析報告，謝謝您。
 
 ### MetaCore系統連結，申請請按此：[https://web.cmdm.tw/metacore/](https://web.cmdm.tw/metacore/)
 
@@ -65,4 +65,4 @@ Untargeted metabolomics profiling analysis試著偵測單一樣品中所有包�
 
 ### 1.7. 是否可以協助實驗設計以及分組？
 
-可以，請向**MetaCore Lab** (ntumetacore@gmail.com)聯絡，並與曾宇鳳教授與郭錦樺教授約時間討論。
+可以，請向**MetaCore Lab** (ntumcmetacore@gmail.com)聯絡，並與曾宇鳳教授與郭錦樺教授約時間討論。
