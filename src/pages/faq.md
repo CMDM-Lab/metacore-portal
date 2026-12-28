@@ -6,7 +6,7 @@ toc: true
 
 以下整理出Metacore使用者常遇到的問題，供您做參考。在[服務詢問](#1-服務詢問)中，您會知道我們所提供的服務。在[實驗分析流程詢問](#3-實驗分析流程詢問)中，您將瞭解您的資料是如何產生、處理。在最後的[報告解讀詢問](#4-報告解讀詢問)中，您會知道報告如何產生，以及如何使用報告做進一步統計分析或是期望的資料呈現。
 
-若您的問題並不在以下內容中，請和**Metacore Lab** (ntumetacore@gmail.com) 聯絡做進一步詢問。
+若您的問題並不在以下內容中，請和**Metacore Lab** (ntumcmetacore@gmail.com) 聯絡做進一步詢問。
 
 ## 1. 服務詢問
 
@@ -46,7 +46,7 @@ Targeted metabolomics analysis可針對一定數量已知代謝物，藉由比�
 
 2\. 您有興趣的代謝物不在標準品資料庫中：
 
-標準報告中的代謝物名稱與統計分析，只包含與標準品資料庫比對成功的訊號。不在資料庫中的代謝物需要另案客製化，請先與**Metacore Lab** (ntumetacore@gmail.com) 討論可行性與費用。
+標準報告中的代謝物名稱與統計分析，只包含與標準品資料庫比對成功的訊號。不在資料庫中的代謝物需要另案客製化，請先與**Metacore Lab** (ntumcmetacore@gmail.com) 討論可行性與費用。
 
 非標的分析可另外提供依 m/z 比對 HMDB 資料庫的推定候選名單。這份名單只依分子量比對，不是鑑定結果，不確定性高。
 
@@ -58,7 +58,7 @@ Untargeted metabolomics profiling analysis試著偵測單一樣品中所有包�
 
 ### 1.7. 是否可以協助實驗設計以及分組？
 
-可以，請向**MetaCore Lab** (ntumetacore@gmail.com)聯絡，並與曾宇鳳教授與郭錦樺教授約時間討論。
+可以，請向**MetaCore Lab** (ntumcmetacore@gmail.com)聯絡，並與曾宇鳳教授與郭錦樺教授約時間討論。
 
 ## 2. 樣品前處理相關問題
 
@@ -74,13 +74,13 @@ Untargeted metabolomics profiling analysis試著偵測單一樣品中所有包�
 
 ### 2.2. 血液尿液等臨床檢體的檢體收集注意事項?
 
-臨床檢體注意事項請與**Metacore Lab** (ntumetacore@gmail.com) 聯絡。
+臨床檢體注意事項請與**Metacore Lab** (ntumcmetacore@gmail.com) 聯絡。
 
 ### 2.3. 是否建議自行樣品萃取?
 
 一般來說，大部分的樣品種類我們都可以代為萃取，細胞樣品因為不易保存，所以建議使用者自行萃取。
 
-細胞萃取的建議作法請與**Metacore Lab** (ntumetacore@gmail.com) 聯絡。
+細胞萃取的建議作法請與**Metacore Lab** (ntumcmetacore@gmail.com) 聯絡。
 
 ### 2.4. 檢品要如何運送?
 
@@ -126,7 +126,7 @@ Untargeted metabolomics profiling analysis試著偵測單一樣品中所有包�
 
 樣本數少時（例如每組 3 個），通常無法達到 Tier 1，報告會註明實際採用的層級。
 
-至於適當的統計方式建議，可以在您取得分析報告後與**Metacore Lab** (ntumetacore@gmail.com)聯絡並與曾宇鳳教授約時間討論並詢問是否有合適或是建議的統計分析方式。
+至於適當的統計方式建議，可以在您取得分析報告後與**Metacore Lab** (ntumcmetacore@gmail.com)聯絡並與曾宇鳳教授約時間討論並詢問是否有合適或是建議的統計分析方式。
 
 ## 4. 報告解讀詢問
 
@@ -165,7 +165,7 @@ Untargeted metabolomics profiling analysis試著偵測單一樣品中所有包�
 - Gut Microbiota Metabolite Quantitation Analysis（腸胃道菌代謝物定量分析）
 - Fecal Major Bile Acid Analysis（糞便主要膽酸定量分析）
 
-如果在相對定量研究中發現具有統計差異的代謝物或是想對有興趣的代謝物做定量的分析，請向**Metacore Lab** (ntumetacore@gmail.com)聯絡。我們將為您做進一步的說明。
+如果在相對定量研究中發現具有統計差異的代謝物或是想對有興趣的代謝物做定量的分析，請向**Metacore Lab** (ntumcmetacore@gmail.com)聯絡。我們將為您做進一步的說明。
 
 ### 4.4. 分析報告包含許多檔案，我該用哪一個？
 
@@ -191,7 +191,7 @@ Untargeted metabolomics profiling analysis試著偵測單一樣品中所有包�
 
 ### 5.1. Pilot study 會建議使用多少樣本？
 
-一般建議是約30個樣本，如仍有疑問請向**Metacore Lab** (ntumetacore@gmail.com)聯絡並與曾宇鳳教授與郭錦樺教授約時間討論樣本數是否足夠進行pilot study。
+一般建議是約30個樣本，如仍有疑問請向**Metacore Lab** (ntumcmetacore@gmail.com)聯絡並與曾宇鳳教授與郭錦樺教授約時間討論樣本數是否足夠進行pilot study。
 
 ### 5.2. 請問要如何引用你們的實驗數據處理方法？
 
